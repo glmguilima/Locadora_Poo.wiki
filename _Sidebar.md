@@ -1,7 +1,0 @@
-oii 
-
-
-home 
-
-
-requisitos
