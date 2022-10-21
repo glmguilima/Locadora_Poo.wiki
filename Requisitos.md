@@ -6,6 +6,7 @@ Carro | número de passageiros, número de portas, média de quilômetros por li
 ônibus | número de passageiros, categoria (leito, executivo ou convencional), serviço de internet sem fio (sim ou não) e ar-condicionado (sim ou não).
 Caminhão | número de eixos e carga máxima.
 
+R2.A relação de todos os veículos para locação, assim como os métodos para incluir, alterar e capturar os dados de um ou mais veículos devem ser implementados por uma classe A de processamento que implementa a interface IVeiculos (disponível no Moodle). A interação entre o usuário e essa classe A deve ser implementada por uma classe de interface console ou gráfica B.
 
 R3. Para realizar uma locação de veículo, um Cliente deve ser previamente cadastrado. Um Cliente deve informar os seguintes dados: nome, CPF, número da carteira de motorista, endereço e telefone.
 
